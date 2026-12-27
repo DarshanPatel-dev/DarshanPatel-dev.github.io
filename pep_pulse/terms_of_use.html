@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terms of Use | PepPulse: GLP-1 Shot Tracker</title>
+  <meta name="description" content="Terms of Use for PepPulse: GLP-1 Shot Tracker, including medical and dosing disclaimers, permissions, Google AdMob ads, and subscription terms." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0d0b1a;
+      --surface: rgba(24, 20, 44, 0.7);
+      --surface-border: rgba(232, 228, 255, 0.08);
+      --surface-hover: rgba(32, 27, 60, 0.85);
+      --primary: #8b5cf6;
+      --primary-glow: rgba(139, 92, 246, 0.35);
+      --accent: #a78bfa;
+      --accent-soft: #ddd6fe;
+      --text-main: #f5f3ff;
+      --text-muted: #a9a3c4;
+      --text-dim: #6f6a8a;
+      --card-radius: 20px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text-main);
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.7;
+      overflow-x: hidden;
+      position: relative;
+      padding-bottom: 5rem;
+    }
+
+    .ambient-glow {
+      position: fixed;
+      width: 500px;
+      height: 500px;
+      border-radius: 50%;
+      filter: blur(140px);
+      z-index: -1;
+      opacity: 0.22;
+      pointer-events: none;
+    }
+    .glow-1 {
+      top: -120px;
+      left: -120px;
+      background: var(--primary);
+    }
+    .glow-2 {
+      bottom: 10%;
+      right: -140px;
+      background: #22d3ee;
+      opacity: 0.12;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      background: rgba(13, 11, 26, 0.82);
+      border-bottom: 1px solid var(--surface-border);
+      z-index: 100;
+      padding: 1.1rem 2rem;
+    }
+    .nav-container {
+      max-width: 900px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo {
+      font-weight: 800;
+      font-size: 1.15rem;
+      letter-spacing: -0.5px;
+      color: var(--text-main);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .logo-badge {
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      background: var(--primary);
+      border-radius: 50%;
+      box-shadow: 0 0 10px var(--primary);
+    }
+    .back-link {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+      transition: color 0.2s;
+    }
+    .back-link:hover {
+      color: var(--text-main);
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 3.5rem auto 0;
+      padding: 0 1.5rem;
+    }
+
+    .doc-header {
+      margin-bottom: 2.5rem;
+      border-bottom: 1px solid var(--surface-border);
+      padding-bottom: 1.8rem;
+    }
+    .app-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 4px 12px 4px 6px;
+      background: rgba(139, 92, 246, 0.1);
+      border: 1px solid rgba(139, 92, 246, 0.3);
+      border-radius: 20px;
+      font-size: 0.82rem;
+      color: var(--accent-soft);
+      margin-bottom: 1rem;
+      font-weight: 600;
+    }
+    .app-tag-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 2px;
+      width: 24px;
+      height: 22px;
+      border-radius: 6px;
+      background: linear-gradient(135deg, #8b5cf6, #22d3ee);
+      font-size: 0.62rem;
+      font-weight: 800;
+      color: var(--text-main);
+      letter-spacing: 0;
+    }
+    h1 {
+      font-size: clamp(2rem, 4vw, 2.8rem);
+      font-weight: 800;
+      line-height: 1.2;
+      letter-spacing: -1px;
+      margin-bottom: 0.8rem;
+    }
+    .effective-date {
+      color: var(--text-dim);
+      font-size: 0.9rem;
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    .summary-box {
+      background: var(--surface);
+      border: 1px solid var(--surface-border);
+      border-left: 4px solid var(--accent);
+      border-radius: 12px;
+      padding: 1.4rem 1.6rem;
+      margin-bottom: 2.5rem;
+      backdrop-filter: blur(10px);
+    }
+    .summary-box p {
+      color: var(--text-main);
+      font-size: 0.96rem;
+      font-weight: 500;
+    }
+
+    .policy-content section {
+      background: var(--surface);
+      border: 1px solid var(--surface-border);
+      border-radius: var(--card-radius);
+      padding: 2rem 2.2rem;
+      margin-bottom: 1.8rem;
+      backdrop-filter: blur(16px);
+    }
+    .policy-content h2 {
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .policy-content p {
+      color: var(--text-muted);
+      font-size: 0.98rem;
+      margin-bottom: 1.1rem;
+    }
+    .policy-content p:last-child {
+      margin-bottom: 0;
+    }
+    .policy-content a {
+      color: var(--accent);
+    }
+
+    ul {
+      list-style-type: disc;
+      padding-left: 1.4rem;
+      color: var(--text-muted);
+      margin-bottom: 1.2rem;
+    }
+    li {
+      margin-bottom: 0.5rem;
+      font-size: 0.96rem;
+    }
+    li strong {
+      color: var(--text-main);
+    }
+
+    .contact-card {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--surface-border);
+      border-radius: 14px;
+      padding: 1.4rem;
+      margin-top: 1rem;
+      color: var(--text-muted);
+    }
+    .contact-card strong {
+      color: var(--text-main);
+      display: block;
+      margin-bottom: 0.3rem;
+    }
+    .contact-card a {
+      color: var(--accent);
+      text-decoration: none;
+      word-break: break-all;
+    }
+
+    footer {
+      max-width: 900px;
+      margin: 4rem auto 0;
+      padding: 2rem 1.5rem 0;
+      border-top: 1px solid var(--surface-border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      color: var(--text-dim);
+      font-size: 0.88rem;
+    }
+    footer a {
+      color: var(--text-muted);
+      text-decoration: none;
+    }
+    footer a:hover {
+      color: var(--text-main);
+    }
+
+    @media (max-width: 600px) {
+      .policy-content section {
+        padding: 1.5rem;
+      }
+      header {
+        padding: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="ambient-glow glow-1"></div>
+  <div class="ambient-glow glow-2"></div>
+
+  <header>
+    <div class="nav-container">
+      <a href="/" class="logo">
+        <span class="logo-badge"></span>
+        Darshan Patel
+      </a>
+      <a href="/" class="back-link">&larr; Back to Home</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="doc-header">
+      <div class="app-tag"><span class="app-tag-icon">PP</span> PepPulse: GLP-1 Shot Tracker</div>
+      <h1>Terms of Use</h1>
+      <div class="effective-date">Last Updated: December 2026</div>
+    </div>
+
+    <div class="summary-box">
+      <p>
+        <strong>Notice:</strong> By downloading, installing, or using <em>PepPulse: GLP-1 Shot Tracker</em>, you agree to these Terms of Use and the Apple Standard EULA. This Application is a personal logging utility only—not medical advice or a dosing calculator.
+      </p>
+    </div>
+
+    <div class="policy-content">
+
+      <section>
+        <h2>1. Scope of License</h2>
+        <p>
+          We grant you a personal, revocable, non-exclusive, non-transferable, limited license to install and use <strong>PepPulse: GLP-1 Shot Tracker</strong> ("the Application") on iPhone and iPad devices you own or control, subject to these Terms and Apple Media Services rules.
+        </p>
+        <p>
+          You may not copy, modify, reverse engineer, decompile, disassemble, or distribute the Application's source code, body-map assets, meal scoring logic, or UI components.
+        </p>
+      </section>
+
+      <section>
+        <h2>2. Medical &amp; Dosing Disclaimer</h2>
+        <p>
+          The Application is intended strictly for personal record-keeping and general informational tracking. <strong>It does not provide medical advice, diagnosis, prescription guidance, or clinically verified pharmacokinetic dosing.</strong>
+        </p>
+        <ul>
+          <li><strong>Follow Your Prescriber:</strong> Always confirm medication choice (Semaglutide, Tirzepatide, Liraglutide, Oral Semaglutide), preset or custom strengths, titration steps, and injection schedules with a licensed healthcare provider.</li>
+          <li><strong>Estimated Active Level &amp; Scores:</strong> Any "estimated active level" number, GLP-1 Meal Score (out of 100), calorie/macro totals, or 30-day side-effect summaries are approximate tracking aids and must not be used to adjust or skip doses.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>3. Permissions &amp; Local Responsibility</h2>
+        <p>
+          You control optional system permissions on your device and remain responsible for verifying your entries and backups:
+        </p>
+        <ul>
+          <li><strong>Local Notifications:</strong> Dose-day reminders and countdowns depend on iOS notification permissions, Do Not Disturb/Focus modes, and accurate device time; do not rely solely on notifications for time-critical medication schedules.</li>
+          <li><strong>App Tracking Transparency:</strong> Ad-tracking consent (`NSUserTrackingUsageDescription`) is managed through iOS and can be changed anytime in <strong>Settings &gt; Privacy &amp; Security &gt; Tracking</strong>.</li>
+          <li><strong>On-Device Logs:</strong> Because logs are stored locally without an account, uninstalling the app or losing an unbacked-up device can permanently erase your dose history, weight logs, and check-ins.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>4. Subscriptions and In-App Purchases</h2>
+        <p>
+          Optional subscription plans or in-app purchases may unlock additional programs, tools, or ad-free usage.
+        </p>
+        <ul>
+          <li><strong>Payment &amp; Billing:</strong> Charges are billed to your Apple ID account and managed solely by Apple through the App Store.</li>
+          <li><strong>Auto-Renewal:</strong> Subscriptions renew automatically unless canceled at least 24 hours before the end of the current billing period.</li>
+          <li><strong>Managing Subscriptions:</strong> Manage or cancel anytime in <strong>Settings &gt; your name &gt; Subscriptions</strong>.</li>
+          <li><strong>Free Trials &amp; Restore:</strong> Any unused trial portion may be forfeited upon purchase where applicable. Use the in-app Restore option under the same Apple ID to restore prior purchases.</li>
+          <li><strong>Refunds:</strong> Refund requests are governed by Apple Media Services policies.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>5. Advertisements &amp; Third-Party Content</h2>
+        <p>
+          The free tier may display ads served by Google AdMob. Third-party ads do not access your medication logs, injection sites, nutrition data, or symptom check-ins.
+        </p>
+        <p>
+          We are not responsible for the accuracy, safety, or claims of third-party advertisements or linked websites. See our <a href="privacy-policy.html">Privacy Policy</a> for data-handling details.
+        </p>
+      </section>
+
+      <section>
+        <h2>6. Disclaimer of Warranties ("AS IS")</h2>
+        <p>
+          The Application, including widgets (Small, Medium, and Lock Screen), iPhone/iPad layouts, unit conversions (pounds/oz or kilograms/ml), and 6-site injection suggestions, is provided <strong>"AS IS"</strong> and <strong>"AS AVAILABLE"</strong> without warranties of any kind.
+        </p>
+      </section>
+
+      <section>
+        <h2>7. Limitation of Liability</h2>
+        <p>
+          To the fullest extent permitted by law, the developer is not liable for adverse health events, dosing errors, missed reminders, data loss from local storage or device resets, or indirect, incidental, or consequential damages arising from your use of the Application.
+        </p>
+      </section>
+
+      <section>
+        <h2>8. Governing Terms &amp; Apple EULA</h2>
+        <p>
+          These Terms supplement the <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple Standard EULA Agreement</a>. Where these Terms conflict with the Apple Standard EULA regarding app-specific disclaimers or usage rules, these Terms control to the extent permitted.
+        </p>
+      </section>
+
+      <section>
+        <h2>9. Changes to These Terms</h2>
+        <p>
+          We may revise these Terms periodically and update the "Last Updated" date on this page. Continued use of the Application after changes are posted constitutes acceptance.
+        </p>
+      </section>
+
+      <section>
+        <h2>10. Contact &amp; Legal Inquiries</h2>
+        <p>
+          For questions or support regarding these Terms of Use, contact:
+        </p>
+        <div class="contact-card">
+          <strong>Darshan Patel</strong>
+          Surat, Gujarat, India<br>
+          Email: <a href="mailto:pateldarsh8311@gmail.com">pateldarsh8311@gmail.com</a>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer>
+    <div>&copy; 2026 PepPulse: GLP-1 Shot Tracker. All rights reserved.</div>
+    <div>
+      <a href="privacy-policy.html">Privacy Policy</a> &bull;
+      <a href="/">Developer Home</a>
+    </div>
+  </footer>
+
+</body>
+</html>
