@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy | PepPulse: GLP-1 Shot Tracker</title>
+  <meta name="description" content="Privacy Policy for PepPulse: GLP-1 Shot Tracker. How GLP-1 dose logs, injection sites, nutrition, weight, check-ins, reminders, ads, and subscriptions are handled on your device." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0d0b1a;
+      --surface: rgba(24, 20, 44, 0.7);
+      --surface-border: rgba(232, 228, 255, 0.08);
+      --surface-hover: rgba(32, 27, 60, 0.85);
+      --primary: #8b5cf6;
+      --primary-glow: rgba(139, 92, 246, 0.35);
+      --accent: #a78bfa;
+      --accent-soft: #ddd6fe;
+      --text-main: #f5f3ff;
+      --text-muted: #a9a3c4;
+      --text-dim: #6f6a8a;
+      --card-radius: 20px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text-main);
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.7;
+      overflow-x: hidden;
+      position: relative;
+      padding-bottom: 5rem;
+    }
+
+    .ambient-glow {
+      position: fixed;
+      width: 500px;
+      height: 500px;
+      border-radius: 50%;
+      filter: blur(140px);
+      z-index: -1;
+      opacity: 0.22;
+      pointer-events: none;
+    }
+    .glow-1 {
+      top: -120px;
+      left: -120px;
+      background: var(--primary);
+    }
+    .glow-2 {
+      bottom: 10%;
+      right: -140px;
+      background: #22d3ee;
+      opacity: 0.12;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      background: rgba(13, 11, 26, 0.82);
+      border-bottom: 1px solid var(--surface-border);
+      z-index: 100;
+      padding: 1.1rem 2rem;
+    }
+    .nav-container {
+      max-width: 900px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo {
+      font-weight: 800;
+      font-size: 1.15rem;
+      letter-spacing: -0.5px;
+      color: var(--text-main);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .logo-badge {
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      background: var(--primary);
+      border-radius: 50%;
+      box-shadow: 0 0 10px var(--primary);
+    }
+    .back-link {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+      transition: color 0.2s;
+    }
+    .back-link:hover {
+      color: var(--text-main);
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 3.5rem auto 0;
+      padding: 0 1.5rem;
+    }
+
+    .doc-header {
+      margin-bottom: 2.5rem;
+      border-bottom: 1px solid var(--surface-border);
+      padding-bottom: 1.8rem;
+    }
+    .app-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 4px 12px 4px 6px;
+      background: rgba(139, 92, 246, 0.1);
+      border: 1px solid rgba(139, 92, 246, 0.3);
+      border-radius: 20px;
+      font-size: 0.82rem;
+      color: var(--accent-soft);
+      margin-bottom: 1rem;
+      font-weight: 600;
+    }
+    .app-tag-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 2px;
+      width: 24px;
+      height: 22px;
+      border-radius: 6px;
+      background: linear-gradient(135deg, #8b5cf6, #22d3ee);
+      font-size: 0.62rem;
+      font-weight: 800;
+      color: var(--text-main);
+      letter-spacing: 0;
+    }
+    h1 {
+      font-size: clamp(2rem, 4vw, 2.8rem);
+      font-weight: 800;
+      line-height: 1.2;
+      letter-spacing: -1px;
+      margin-bottom: 0.8rem;
+    }
+    .effective-date {
+      color: var(--text-dim);
+      font-size: 0.9rem;
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    .summary-box {
+      background: var(--surface);
+      border: 1px solid var(--surface-border);
+      border-left: 4px solid var(--accent);
+      border-radius: 12px;
+      padding: 1.4rem 1.6rem;
+      margin-bottom: 2.5rem;
+      backdrop-filter: blur(10px);
+    }
+    .summary-box p {
+      color: var(--text-main);
+      font-size: 0.96rem;
+      font-weight: 500;
+    }
+
+    .policy-content section {
+      background: var(--surface);
+      border: 1px solid var(--surface-border);
+      border-radius: var(--card-radius);
+      padding: 2rem 2.2rem;
+      margin-bottom: 1.8rem;
+      backdrop-filter: blur(16px);
+    }
+    .policy-content h2 {
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .policy-content p {
+      color: var(--text-muted);
+      font-size: 0.98rem;
+      margin-bottom: 1.1rem;
+    }
+    .policy-content p:last-child {
+      margin-bottom: 0;
+    }
+    .policy-content a {
+      color: var(--accent);
+    }
+
+    .perm-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1.1rem;
+      margin: 1.2rem 0;
+    }
+    .perm-item {
+      background: rgba(0, 0, 0, 0.25);
+      border: 1px solid var(--surface-border);
+      border-radius: 14px;
+      padding: 1.1rem 1.3rem;
+    }
+    .perm-item-header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      color: var(--text-main);
+      font-size: 1rem;
+      margin-bottom: 0.4rem;
+    }
+    .perm-icon {
+      font-size: 1.2rem;
+    }
+    .perm-item p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin: 0;
+    }
+
+    ul {
+      list-style-type: disc;
+      padding-left: 1.4rem;
+      color: var(--text-muted);
+      margin-bottom: 1.2rem;
+    }
+    li {
+      margin-bottom: 0.5rem;
+      font-size: 0.96rem;
+    }
+    li strong {
+      color: var(--text-main);
+    }
+
+    .contact-card {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--surface-border);
+      border-radius: 14px;
+      padding: 1.4rem;
+      margin-top: 1rem;
+      color: var(--text-muted);
+    }
+    .contact-card strong {
+      color: var(--text-main);
+      display: block;
+      margin-bottom: 0.3rem;
+    }
+    .contact-card a {
+      color: var(--accent);
+      text-decoration: none;
+      word-break: break-all;
+    }
+
+    footer {
+      max-width: 900px;
+      margin: 4rem auto 0;
+      padding: 2rem 1.5rem 0;
+      border-top: 1px solid var(--surface-border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      color: var(--text-dim);
+      font-size: 0.88rem;
+    }
+    footer a {
+      color: var(--text-muted);
+      text-decoration: none;
+    }
+    footer a:hover {
+      color: var(--text-main);
+    }
+
+    @media (max-width: 600px) {
+      .policy-content section {
+        padding: 1.5rem;
+      }
+      header {
+        padding: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="ambient-glow glow-1"></div>
+  <div class="ambient-glow glow-2"></div>
+
+  <header>
+    <div class="nav-container">
+      <a href="/" class="logo">
+        <span class="logo-badge"></span>
+        Darshan Patel
+      </a>
+      <a href="/" class="back-link">&larr; Back to Home</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="doc-header">
+      <div class="app-tag"><span class="app-tag-icon">PP</span> PepPulse: GLP-1 Shot Tracker</div>
+      <h1>Privacy Policy</h1>
+      <div class="effective-date">Last Updated: December 2026</div>
+    </div>
+
+    <div class="summary-box">
+      <p>
+        <strong>Summary:</strong> <em>PepPulse: GLP-1 Shot Tracker</em> stores your dose logs, injection site rotations, nutrition and water records, weight entries, side-effect check-ins, and unit preferences locally on your iPhone or iPad. No account is required, we do not upload your logs to our servers, and we do not sell your personal health logs. Free-tier usage may display ads via Google AdMob, which does not receive your dose, weight, nutrition, or symptom records.
+      </p>
+    </div>
+
+    <div class="policy-content">
+
+      <section>
+        <h2>1. Overview</h2>
+        <p>
+          This Privacy Policy explains how <strong>PepPulse: GLP-1 Shot Tracker</strong> ("the Application", "we", "our", or "us") handles information when you use the Application on iPhone and iPad.
+        </p>
+        <p>
+          The Application helps you log GLP-1 doses (including Semaglutide, Tirzepatide, Liraglutide, and Oral Semaglutide), track injection sites across a 6-site body map, log food, protein, fiber, carbs, fat, and water, track weight and milestones, record symptom check-ins, and view widgets. You do not need an account to use the Application.
+        </p>
+      </section>
+
+      <section>
+        <h2>2. iOS Permissions We Request</h2>
+        <p>
+          The Application requests system permissions only when needed for optional features or advertising compliance:
+        </p>
+
+        <div class="perm-list">
+          <div class="perm-item">
+            <div class="perm-item-header">
+              <span class="perm-icon">🔔</span> Notifications (Optional — Dose-Day Reminders)
+            </div>
+            <p>
+              If you enable dose-day reminders at your chosen time, iOS requests permission to deliver local notifications. Schedules and countdowns are generated and triggered on your device and are not sent to our servers.
+            </p>
+          </div>
+
+          <div class="perm-item">
+            <div class="perm-item-header">
+              <span class="perm-icon">🎯</span> App Tracking Transparency (NSUserTrackingUsageDescription)
+            </div>
+            <p>
+              When ads are enabled, iOS may ask for permission to track across apps and websites. If allowed, Google AdMob may access your device's Identifier for Advertisers (IDFA) for more relevant ads. If declined, free-tier ads remain non-personalized. This permission is never linked to your doses, weights, meals, or side effects. You can update your choice anytime in <strong>Settings &rarr; Privacy &amp; Security &rarr; Tracking</strong>.
+            </p>
+          </div>
+        </div>
+
+        <p>
+          The Application does <strong>not</strong> request access to your camera, microphone, contacts, photo library, or precise location.
+        </p>
+      </section>
+
+      <section>
+        <h2>3. How Your Tracker Data Is Handled</h2>
+        <p>
+          All tracking data is stored locally on your device (and in your personal iCloud or device backup if you have those enabled in iOS):
+        </p>
+
+        <div class="perm-list">
+          <div class="perm-item">
+            <div class="perm-item-header">
+              <span class="perm-icon">💉</span> Doses, Steps &amp; Injection Sites
+            </div>
+            <p>
+              Logged medicines, preset or custom strengths, timestamps, notes, dose-step indicators, estimated active-level figures, full dose history, and your 6-site body map rotation suggestions remain on your device.
+            </p>
+          </div>
+
+          <div class="perm-item">
+            <div class="perm-item-header">
+              <span class="perm-icon">🥗</span> Food, Hydration &amp; Weight Progress
+            </div>
+            <p>
+              Protein and water goals, calories, macros (protein, fiber, carbs, fat), quick meal selections, GLP-1 Meal Scores, weight logs, goal progress, 5 milestones, logging streaks, and unit settings (pounds/oz or kilograms/ml) stay local.
+            </p>
+          </div>
+
+          <div class="perm-item">
+            <div class="perm-item-header">
+              <span class="perm-icon">🩺</span> Check-Ins &amp; Widget Snapshots
+            </div>
+            <p>
+              One-tap check-ins (nausea, fatigue, reflux, low appetite, headache, constipation, or feeling great) and 30-day side-effect summaries remain on device. Small, Medium, and Lock Screen widgets read only the local summary data needed to render your countdowns, goals, or progress.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>4. Third-Party Advertising (Google AdMob)</h2>
+        <p>
+          The free version of the Application may display ads served by Google AdMob. The Google Mobile Ads SDK does <strong>not</strong> receive your GLP-1 dose logs, injection sites, nutrition entries, weight history, or side-effect check-ins. To deliver and measure ads, Google may automatically collect technical data such as:
+        </p>
+        <ul>
+          <li>Device model, OS version, screen metrics, and system language.</li>
+          <li>IP address (used to infer approximate region for ad serving).</li>
+          <li>Advertising identifier (IDFA), only if you grant App Tracking Transparency permission.</li>
+          <li>Ad impressions, clicks, and SDK load/performance diagnostics.</li>
+        </ul>
+        <p>
+          See <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google's Advertising Policy</a> and the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.
+        </p>
+      </section>
+
+      <section>
+        <h2>5. Subscriptions &amp; In-App Purchases</h2>
+        <p>
+          The Application may offer optional subscription plans or in-app purchases (for example, expanded tracking tools or ad-free usage).
+        </p>
+        <ul>
+          <li><strong>Payment Processing:</strong> Billing, renewals, and receipt validation are handled directly by Apple via the App Store (StoreKit).</li>
+          <li><strong>No Payment Data Stored:</strong> We do not collect or store credit cards, billing addresses, or banking details.</li>
+          <li><strong>Subscription Control:</strong> Manage or cancel anytime in <strong>Settings &rarr; your name &rarr; Subscriptions</strong>.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>6. Analytics &amp; Diagnostics</h2>
+        <p>
+          Aside from technical diagnostics generated by the Google Mobile Ads SDK on ad-supported views, we do not embed third-party behavioral analytics SDKs. If you opt into sharing crash reports with developers in iOS settings, Apple may provide anonymized crash and stability diagnostics without your personal health logs.
+        </p>
+      </section>
+
+      <section>
+        <h2>7. Data Retention, Security &amp; Deletion</h2>
+        <p>
+          Because we do not operate backend servers or cloud databases for your tracker entries, we do not hold a remote copy of your logs.
+        </p>
+        <ul>
+          <li>Deleting the Application removes locally stored doses, notes, nutrition logs, weight entries, check-ins, and preferences from your device.</li>
+          <li>Data processed by Google AdMob follows Google's retention policies. You can reset your ad identifier or restrict tracking in iOS privacy settings.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>8. Children's Privacy</h2>
+        <p>
+          The Application is not intended for children under 13, and we do not knowingly collect personal data from children. If you believe a child's information was shared through third-party ad services, please contact us so we can address it.
+        </p>
+      </section>
+
+      <section>
+        <h2>9. Changes to This Privacy Policy</h2>
+        <p>
+          We may update this Privacy Policy as features, SDKs, or App Store policies evolve. Updates will be published at this URL with a revised "Last Updated" date.
+        </p>
+      </section>
+
+      <section>
+        <h2>10. Contact Us</h2>
+        <p>
+          For questions about this Privacy Policy or your data, contact:
+        </p>
+        <div class="contact-card">
+          <strong>Darshan Patel</strong>
+          Surat, Gujarat, India<br>
+          Email: <a href="mailto:pateldarsh8311@gmail.com">pateldarsh8311@gmail.com</a>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer>
+    <div>&copy; 2026 PepPulse: GLP-1 Shot Tracker. All rights reserved.</div>
+    <div>
+      <a href="terms-of-use.html">Terms of Use</a> &bull;
+      <a href="/">Developer Home</a>
+    </div>
+  </footer>
+
+</body>
+</html>
