@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terms of Use | StepWalk</title>
+  <meta name="description" content="Terms of Use for StepWalk, including permissions, fitness and medical disclaimer, outdoor safety, estimates notice, Google AdMob ads, and StepWalk Pro subscriptions." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0d0b1a;
+      --surface: rgba(24, 20, 44, 0.7);
+      --surface-border: rgba(232, 228, 255, 0.08);
+      --surface-hover: rgba(32, 27, 60, 0.85);
+      --primary: #8b5cf6;
+      --primary-glow: rgba(139, 92, 246, 0.35);
+      --accent: #a78bfa;
+      --accent-soft: #ddd6fe;
+      --text-main: #f5f3ff;
+      --text-muted: #a9a3c4;
+      --text-dim: #6f6a8a;
+      --card-radius: 20px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text-main);
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.7;
+      overflow-x: hidden;
+      position: relative;
+      padding-bottom: 5rem;
+    }
+
+    /* Ambient Background Glow */
+    .ambient-glow {
+      position: fixed;
+      width: 500px;
+      height: 500px;
+      border-radius: 50%;
+      filter: blur(140px);
+      z-index: -1;
+      opacity: 0.22;
+      pointer-events: none;
+    }
+    .glow-1 {
+      top: -120px;
+      left: -120px;
+      background: var(--primary);
+    }
+    .glow-2 {
+      bottom: 10%;
+      right: -140px;
+      background: #22d3ee;
+      opacity: 0.12;
+    }
+
+    /* Navigation Bar */
+    header {
+      position: sticky;
+      top: 0;
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      background: rgba(13, 11, 26, 0.82);
+      border-bottom: 1px solid var(--surface-border);
+      z-index: 100;
+      padding: 1.1rem 2rem;
+    }
+    .nav-container {
+      max-width: 900px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo {
+      font-weight: 800;
+      font-size: 1.15rem;
+      letter-spacing: -0.5px;
+      color: var(--text-main);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .logo-badge {
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      background: var(--primary);
+      border-radius: 50%;
+      box-shadow: 0 0 10px var(--primary);
+    }
+    .back-link {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+      transition: color 0.2s;
+    }
+    .back-link:hover {
+      color: var(--text-main);
+    }
+
+    /* Policy Container */
+    .container {
+      max-width: 900px;
+      margin: 3.5rem auto 0;
+      padding: 0 1.5rem;
+    }
+
+    .doc-header {
+      margin-bottom: 2.5rem;
+      border-bottom: 1px solid var(--surface-border);
+      padding-bottom: 1.8rem;
+    }
+    .app-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 4px 12px 4px 6px;
+      background: rgba(139, 92, 246, 0.1);
+      border: 1px solid rgba(139, 92, 246, 0.3);
+      border-radius: 20px;
+      font-size: 0.82rem;
+      color: var(--accent-soft);
+      margin-bottom: 1rem;
+      font-weight: 600;
+    }
+    .app-tag-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 2px;
+      width: 22px;
+      height: 22px;
+      border-radius: 6px;
+      background: linear-gradient(135deg, #8b5cf6, #22d3ee);
+      font-size: 0.62rem;
+      font-weight: 800;
+      color: var(--text-main);
+      letter-spacing: 0;
+    }
+    h1 {
+      font-size: clamp(2rem, 4vw, 2.8rem);
+      font-weight: 800;
+      line-height: 1.2;
+      letter-spacing: -1px;
+      margin-bottom: 0.8rem;
+    }
+    .effective-date {
+      color: var(--text-dim);
+      font-size: 0.9rem;
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    /* Highlight Banner */
+    .summary-box {
+      background: var(--surface);
+      border: 1px solid var(--surface-border);
+      border-left: 4px solid var(--accent);
+      border-radius: 12px;
+      padding: 1.4rem 1.6rem;
+      margin-bottom: 2.5rem;
+      backdrop-filter: blur(10px);
+    }
+    .summary-box p {
+      color: var(--text-main);
+      font-size: 0.96rem;
+      font-weight: 500;
+    }
+
+    /* Policy Body */
+    .policy-content section {
+      background: var(--surface);
+      border: 1px solid var(--surface-border);
+      border-radius: var(--card-radius);
+      padding: 2rem 2.2rem;
+      margin-bottom: 1.8rem;
+      backdrop-filter: blur(16px);
+    }
+    .policy-content h2 {
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .policy-content p {
+      color: var(--text-muted);
+      font-size: 0.98rem;
+      margin-bottom: 1.1rem;
+    }
+    .policy-content p:last-child {
+      margin-bottom: 0;
+    }
+    .policy-content a {
+      color: var(--accent);
+    }
+
+    /* Permission Blocks */
+    .perm-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1.1rem;
+      margin: 1.2rem 0;
+    }
+    .perm-item {
+      background: rgba(0, 0, 0, 0.25);
+      border: 1px solid var(--surface-border);
+      border-radius: 14px;
+      padding: 1.1rem 1.3rem;
+    }
+    .perm-item-header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      color: var(--text-main);
+      font-size: 1rem;
+      margin-bottom: 0.4rem;
+    }
+    .perm-icon {
+      font-size: 1.2rem;
+    }
+    .perm-item p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin: 0;
+    }
+
+    /* Lists */
+    ul {
+      list-style-type: disc;
+      padding-left: 1.4rem;
+      color: var(--text-muted);
+      margin-bottom: 1.2rem;
+    }
+    li {
+      margin-bottom: 0.5rem;
+      font-size: 0.96rem;
+    }
+    li strong {
+      color: var(--text-main);
+    }
+
+    /* Contact Box */
+    .contact-card {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--surface-border);
+      border-radius: 14px;
+      padding: 1.4rem;
+      margin-top: 1rem;
+      color: var(--text-muted);
+    }
+    .contact-card strong {
+      color: var(--text-main);
+      display: block;
+      margin-bottom: 0.3rem;
+    }
+    .contact-card a {
+      color: var(--accent);
+      text-decoration: none;
+      word-break: break-all;
+    }
+
+    /* Footer */
+    footer {
+      max-width: 900px;
+      margin: 4rem auto 0;
+      padding: 2rem 1.5rem 0;
+      border-top: 1px solid var(--surface-border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      color: var(--text-dim);
+      font-size: 0.88rem;
+    }
+    footer a {
+      color: var(--text-muted);
+      text-decoration: none;
+    }
+    footer a:hover {
+      color: var(--text-main);
+    }
+
+    @media (max-width: 600px) {
+      .policy-content section {
+        padding: 1.5rem;
+      }
+      header {
+        padding: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="ambient-glow glow-1"></div>
+  <div class="ambient-glow glow-2"></div>
+
+  <!-- Header Navigation -->
+  <header>
+    <div class="nav-container">
+      <a href="/" class="logo">
+        <span class="logo-badge"></span>
+        Darshan Patel
+      </a>
+      <a href="/" class="back-link">&larr; Back to Home</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="doc-header">
+      <div class="app-tag"><span class="app-tag-icon">SW</span> StepWalk</div>
+      <h1>Terms of Use</h1>
+      <div class="effective-date">Last Updated: December 2026</div>
+    </div>
+
+    <div class="summary-box">
+      <p>
+        <strong>Notice:</strong> By downloading, installing, or using <em>StepWalk</em>, you agree to these Terms of Use and the Apple Standard End User License Agreement (EULA). <em>StepWalk</em> is for general fitness only, is not a medical device or medical advice, and relies on estimates that may not be accurate. Always stay aware of traffic and your surroundings while walking.
+      </p>
+    </div>
+
+    <div class="policy-content">
+
+      <!-- Section 1 -->
+      <section>
+        <h2>1. Scope of License</h2>
+        <p>
+          We grant you a personal, revocable, non-exclusive, non-transferable, limited license to download, install, and use <strong>StepWalk</strong> ("the Application") on iPhone and iPad devices you own or control, subject to the Apple Media Services Terms and Conditions and these Terms.
+        </p>
+        <p>
+          You agree not to modify, reverse engineer, decompile, disassemble, or extract the Application's code, landscape themes, badges, or UI assets. All intellectual property rights remain with the developer.
+        </p>
+      </section>
+
+      <!-- Section 2 -->
+      <section>
+        <h2>2. Permissions &amp; Device Features</h2>
+        <p>
+          Using certain features requires granting system permissions or enabling optional integrations:
+        </p>
+        <div class="perm-list">
+          <div class="perm-item">
+            <div class="perm-item-header">
+              <span class="perm-icon">🏃</span> Motion &amp; Fitness
+            </div>
+            <p>
+              Required for local step, distance, and floor counting.
+            </p>
+          </div>
+
+          <div class="perm-item">
+            <div class="perm-item-header">
+              <span class="perm-icon">📍</span> Location (While Using the App)
+            </div>
+            <p>
+              Used only during active walk recording to plot GPS routes, distance, and pace (including while locked, stopping on pause or finish). Maps are provided by Apple.
+            </p>
+          </div>
+
+          <div class="perm-item">
+            <div class="perm-item-header">
+              <span class="perm-icon">❤️</span> Apple Health (Read-Only, Optional)
+            </div>
+            <p>
+              Optional read-only access to steps, walking/running distance, flights climbed, active energy, and walking/hiking workouts (including Apple Watch data). The Application never writes to Apple Health and never uses Health data for ads.
+            </p>
+          </div>
+
+          <div class="perm-item">
+            <div class="perm-item-header">
+              <span class="perm-icon">🎯</span> App Tracking Transparency &amp; Ad Consent (Google UMP)
+            </div>
+            <p>
+              Tracking permission is requested only for ads; declining still allows core app use. Where required, Google UMP consent controls apply, with <strong>Ad privacy choices</strong> available in Settings.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 3 -->
+      <section>
+        <h2>3. General Fitness Disclaimer &amp; Estimates Notice</h2>
+        <p>
+          The Application is intended for <strong>general fitness and informational purposes only</strong>. <strong>It is not a medical device and does not provide medical advice, diagnosis, or treatment.</strong>
+        </p>
+        <ul>
+          <li><strong>Talk to a Doctor First:</strong> Consult a qualified healthcare professional before starting any new exercise or walking plan, especially if you have medical conditions, injuries, balance issues, or are pregnant.</li>
+          <li><strong>Estimates Only:</strong> All <strong>steps, distance, pace, calories, active minutes, floors, and GPS routes are estimates and may not be accurate</strong> due to sensor limitations, device placement, signal conditions, terrain, or Apple Watch/Apple Health differences.</li>
+          <li><strong>Challenges &amp; Streaks:</strong> Challenges, leaderboards/custom goals, daily streaks, streak freezes, and achievement badges are for motivation only and carry no monetary or medical guarantee.</li>
+        </ul>
+      </section>
+
+      <!-- Section 4 -->
+      <section>
+        <h2>4. Outdoor Safety &amp; Assumption of Risk</h2>
+        <p>
+          Walking and outdoor activity involve inherent physical and environmental risks. You assume full responsibility for your safety and agree to:
+        </p>
+        <ul>
+          <li><strong>Stay Aware of Traffic &amp; Surroundings:</strong> Always obey traffic laws, use sidewalks or safe paths when available, watch for vehicles, cyclists, uneven pavement, weather hazards, and obstacles, and avoid distracted screen viewing while crossing streets.</li>
+          <li><strong>Stop If Unwell:</strong> Stop walking immediately if you feel pain, dizziness, chest discomfort, faintness, or unusual shortness of breath.</li>
+        </ul>
+      </section>
+
+      <!-- Section 5 -->
+      <section>
+        <h2>5. Advertisements &amp; Rewarded Unlocks</h2>
+        <p>
+          The free version displays <strong>Google AdMob</strong> ads, including <strong>app open</strong>, <strong>native</strong>, and <strong>rewarded</strong> ads.
+        </p>
+        <ul>
+          <li>Watching a rewarded ad unlocks one locked feature for a single use and <strong>does not remove ads</strong>.</li>
+          <li>In eligible regions, consent is managed via Google UMP, and you can access <strong>Ad privacy choices</strong> in Settings.</li>
+          <li>We are not responsible for third-party websites, products, or claims shown in ads.</li>
+        </ul>
+      </section>
+
+      <!-- Section 6 -->
+      <section>
+        <h2>6. StepWalk Pro Subscriptions &amp; Purchases</h2>
+        <p>
+          <strong>StepWalk Pro</strong> is an optional auto-renewing subscription (weekly, monthly, or yearly) through Apple that removes ads and unlocks 30-day history, all landscape themes, joining multiple challenges at once, creating your own challenges, and streak freezes.
+        </p>
+        <ul>
+          <li><strong>Billing:</strong> Charged to your Apple ID account at confirmation of purchase and managed by Apple.</li>
+          <li><strong>Auto-Renewal:</strong> Renews automatically unless canceled at least 24 hours before the end of the current billing period.</li>
+          <li><strong>Manage or Cancel:</strong> Go to <strong>Settings &gt; your name &gt; Subscriptions</strong> on your device.</li>
+          <li><strong>Restore Purchase:</strong> Use the Restore Purchase option in the Application while signed in with the same Apple ID.</li>
+          <li><strong>Refunds:</strong> Handled solely by Apple under Apple Media Services policies.</li>
+        </ul>
+      </section>
+
+      <!-- Section 7 -->
+      <section>
+        <h2>7. Disclaimer of Warranties ("AS IS")</h2>
+        <p>
+          The Application is provided <strong>"AS IS"</strong> and <strong>"AS AVAILABLE"</strong> without warranties of any kind, express or implied, including merchantability, fitness for a particular purpose, non-infringement, uninterrupted availability, or accuracy of estimates, GPS routes, or Apple Maps rendering.
+        </p>
+      </section>
+
+      <!-- Section 8 -->
+      <section>
+        <h2>8. Limitation of Liability</h2>
+        <p>
+          To the fullest extent permitted by law, the developer shall not be liable for any injury, accident, traffic incident, health complication, loss of locally stored data, or indirect, incidental, special, or consequential damages arising from your use of or inability to use the Application.
+        </p>
+      </section>
+
+      <!-- Section 9 -->
+      <section>
+        <h2>9. Governing Terms &amp; Apple EULA</h2>
+        <p>
+          These Terms supplement the Apple Licensed Application End User License Agreement (EULA):
+          <br>
+          <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple Standard EULA Agreement</a>.
+        </p>
+        <p>
+          If these Terms conflict with the Apple Standard EULA regarding the matters addressed here, these Terms control to the extent permitted.
+        </p>
+      </section>
+
+      <!-- Section 10 -->
+      <section>
+        <h2>10. Changes to These Terms &amp; Contact</h2>
+        <p>
+          We may update these Terms from time to time and post revisions at this URL with an updated date. Continued use after changes take effect constitutes acceptance.
+        </p>
+        <div class="contact-card">
+          <strong>Darshan Patel</strong>
+          Surat, Gujarat, India<br>
+          Email: <a href="mailto:pateldarsh8311@gmail.com">pateldarsh8311@gmail.com</a>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer>
+    <div>&copy; 2026 StepWalk. All rights reserved.</div>
+    <div>
+      <a href="privacy-policy.html">Privacy Policy</a> &bull;
+      <a href="/">Developer Home</a>
+    </div>
+  </footer>
+
+</body>
+</html>
