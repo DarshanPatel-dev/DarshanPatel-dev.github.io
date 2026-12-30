@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy | Moontent</title>
+  <meta name="description" content="Privacy Policy for Moontent. How night sound detection, microphone permissions, sleep journals, Google AdMob ads, and Apple subscriptions are handled on your device." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0d0b1a;
+      --surface: rgba(24, 20, 44, 0.7);
+      --surface-border: rgba(232, 228, 255, 0.08);
+      --surface-hover: rgba(32, 27, 60, 0.85);
+      --primary: #8b5cf6;
+      --primary-glow: rgba(139, 92, 246, 0.35);
+      --accent: #a78bfa;
+      --accent-soft: #ddd6fe;
+      --text-main: #f5f3ff;
+      --text-muted: #a9a3c4;
+      --text-dim: #6f6a8a;
+      --card-radius: 20px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text-main);
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.7;
+      overflow-x: hidden;
+      position: relative;
+      padding-bottom: 5rem;
+    }
+
+    /* Ambient Background Glow */
+    .ambient-glow {
+      position: fixed;
+      width: 500px;
+      height: 500px;
+      border-radius: 50%;
+      filter: blur(140px);
+      z-index: -1;
+      opacity: 0.22;
+      pointer-events: none;
+    }
+    .glow-1 {
+      top: -120px;
+      left: -120px;
+      background: var(--primary);
+    }
+    .glow-2 {
+      bottom: 10%;
+      right: -140px;
+      background: #22d3ee;
+      opacity: 0.12;
+    }
+
+    /* Navigation Bar */
+    header {
+      position: sticky;
+      top: 0;
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      background: rgba(13, 11, 26, 0.82);
+      border-bottom: 1px solid var(--surface-border);
+      z-index: 100;
+      padding: 1.1rem 2rem;
+    }
+    .nav-container {
+      max-width: 900px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo {
+      font-weight: 800;
+      font-size: 1.15rem;
+      letter-spacing: -0.5px;
+      color: var(--text-main);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .logo-badge {
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      background: var(--primary);
+      border-radius: 50%;
+      box-shadow: 0 0 10px var(--primary);
+    }
+    .back-link {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+      transition: color 0.2s;
+    }
+    .back-link:hover {
+      color: var(--text-main);
+    }
+
+    /* Policy Container */
+    .container {
+      max-width: 900px;
+      margin: 3.5rem auto 0;
+      padding: 0 1.5rem;
+    }
+
+    .doc-header {
+      margin-bottom: 2.5rem;
+      border-bottom: 1px solid var(--surface-border);
+      padding-bottom: 1.8rem;
+    }
+    .app-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 4px 12px 4px 6px;
+      background: rgba(139, 92, 246, 0.1);
+      border: 1px solid rgba(139, 92, 246, 0.3);
+      border-radius: 20px;
+      font-size: 0.82rem;
+      color: var(--accent-soft);
+      margin-bottom: 1rem;
+      font-weight: 600;
+    }
+    .app-tag-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 2px;
+      width: 22px;
+      height: 22px;
+      border-radius: 6px;
+      background: linear-gradient(135deg, #8b5cf6, #22d3ee);
+      font-size: 0.62rem;
+      font-weight: 800;
+      color: var(--text-main);
+      letter-spacing: 0;
+    }
+    h1 {
+      font-size: clamp(2rem, 4vw, 2.8rem);
+      font-weight: 800;
+      line-height: 1.2;
+      letter-spacing: -1px;
+      margin-bottom: 0.8rem;
+    }
+    .effective-date {
+      color: var(--text-dim);
+      font-size: 0.9rem;
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    /* Highlight Banner */
+    .summary-box {
+      background: var(--surface);
+      border: 1px solid var(--surface-border);
+      border-left: 4px solid var(--accent);
+      border-radius: 12px;
+      padding: 1.4rem 1.6rem;
+      margin-bottom: 2.5rem;
+      backdrop-filter: blur(10px);
+    }
+    .summary-box p {
+      color: var(--text-main);
+      font-size: 0.96rem;
+      font-weight: 500;
+    }
+
+    /* Policy Body */
+    .policy-content section {
+      background: var(--surface);
+      border: 1px solid var(--surface-border);
+      border-radius: var(--card-radius);
+      padding: 2rem 2.2rem;
+      margin-bottom: 1.8rem;
+      backdrop-filter: blur(16px);
+    }
+    .policy-content h2 {
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .policy-content p {
+      color: var(--text-muted);
+      font-size: 0.98rem;
+      margin-bottom: 1.1rem;
+    }
+    .policy-content p:last-child {
+      margin-bottom: 0;
+    }
+    .policy-content a {
+      color: var(--accent);
+    }
+
+    /* Feature / Data List */
+    .perm-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1.1rem;
+      margin: 1.2rem 0;
+    }
+    .perm-item {
+      background: rgba(0, 0, 0, 0.25);
+      border: 1px solid var(--surface-border);
+      border-radius: 14px;
+      padding: 1.1rem 1.3rem;
+    }
+    .perm-item-header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      color: var(--text-main);
+      font-size: 1rem;
+      margin-bottom: 0.4rem;
+    }
+    .perm-icon {
+      font-size: 1.2rem;
+    }
+    .perm-item p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin: 0;
+    }
+
+    /* Lists */
+    ul {
+      list-style-type: disc;
+      padding-left: 1.4rem;
+      color: var(--text-muted);
+      margin-bottom: 1.2rem;
+    }
+    li {
+      margin-bottom: 0.5rem;
+      font-size: 0.96rem;
+    }
+    li strong {
+      color: var(--text-main);
+    }
+
+    /* Contact Box */
+    .contact-card {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--surface-border);
+      border-radius: 14px;
+      padding: 1.4rem;
+      margin-top: 1rem;
+      color: var(--text-muted);
+    }
+    .contact-card strong {
+      color: var(--text-main);
+      display: block;
+      margin-bottom: 0.3rem;
+    }
+    .contact-card a {
+      color: var(--accent);
+      text-decoration: none;
+      word-break: break-all;
+    }
+
+    /* Footer */
+    footer {
+      max-width: 900px;
+      margin: 4rem auto 0;
+      padding: 2rem 1.5rem 0;
+      border-top: 1px solid var(--surface-border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      color: var(--text-dim);
+      font-size: 0.88rem;
+    }
+    footer a {
+      color: var(--text-muted);
+      text-decoration: none;
+    }
+    footer a:hover {
+      color: var(--text-main);
+    }
+
+    @media (max-width: 600px) {
+      .policy-content section {
+        padding: 1.5rem;
+      }
+      header {
+        padding: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="ambient-glow glow-1"></div>
+  <div class="ambient-glow glow-2"></div>
+
+  <!-- Header Navigation -->
+  <header>
+    <div class="nav-container">
+      <a href="/" class="logo">
+        <span class="logo-badge"></span>
+        Darshan Patel
+      </a>
+      <a href="/" class="back-link">&larr; Back to Home</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="doc-header">
+      <div class="app-tag"><span class="app-tag-icon">MT</span> Moontent</div>
+      <h1>Privacy Policy</h1>
+      <div class="effective-date">Last Updated: December 2026</div>
+    </div>
+
+    <div class="summary-box">
+      <p>
+        <strong>Summary:</strong> <em>Moontent</em> requires no account or login and keeps your nights, sound clips, scores, check-ins, remedies, habits, tests, and settings on your iPhone or iPad. Audio is analysed on-device and never uploaded or used for ads. We have no servers and cannot see or hear your data. The free version displays Google AdMob ads (banner, native, app open, and rewarded), which may collect technical ad data under Google's policies.
+      </p>
+    </div>
+
+    <div class="policy-content">
+
+      <!-- Section 1 -->
+      <section>
+        <h2>1. Overview</h2>
+        <p>
+          This Privacy Policy explains how <strong>Moontent</strong> ("the Application", "we", "our", or "us") handles information when you use the Application on iPhone and iPad.
+        </p>
+        <p>
+          Moontent provides night sound detection (snoring, talking, laughing, coughing, sneezing, pets, and babies), snoring charts (soft, strong, and heavy levels), sleep scores, time in bed, restless minutes, saved sound clips, five sleep places with moving night scenes, a sleep sound mixer and timer, a wake-up alarm with 6 ring tones (including optional early ringing on movement), breathing guides, optional roll-over nudges, remedy tests, timed throat exercises, Snore Studio voice effects, morning check-ins and sleep journals, sleep goals, stars and medals, 14-night PDF snoring reports, and bedtime reminders.
+        </p>
+        <p>
+          No account or login is needed to use the Application. All sleep and wellness data is for general wellness only and is not medical advice.
+        </p>
+      </section>
+
+      <!-- Section 2 -->
+      <section>
+        <h2>2. iOS Permissions &amp; Consent Blocks</h2>
+        <p>
+          Moontent requests only the permissions required by the features you choose to use:
+        </p>
+
+        <div class="perm-list">
+          <div class="perm-item">
+            <div class="perm-item-header">
+              <span class="perm-icon">🎙️</span> Microphone (NSMicrophoneUsageDescription)
+            </div>
+            <p>
+              Used to detect and record snoring and other night sounds (including while the screen is locked) and to record audio in Snore Studio. Night listening runs only after you start it, continues when the phone is locked, and stops when you end the night. Sound is analysed on your device and is never uploaded to our servers or used for advertising.
+            </p>
+          </div>
+
+          <div class="perm-item">
+            <div class="perm-item-header">
+              <span class="perm-icon">🔔</span> Notifications (Optional — Alarm &amp; Bedtime Reminder)
+            </div>
+            <p>
+              Used for the wake-up alarm and the optional bedtime reminder. Schedules and alerts are handled locally on your device.
+            </p>
+          </div>
+
+          <div class="perm-item">
+            <div class="perm-item-header">
+              <span class="perm-icon">🎯</span> App Tracking Transparency (NSUserTrackingUsageDescription)
+            </div>
+            <p>
+              Asked only for advertising. The Application works if you decline tracking; in that case, ads shown in the free version are non-personalized. You can update this choice anytime in Settings &rarr; Privacy &amp; Security &rarr; Tracking.
+            </p>
+          </div>
+
+          <div class="perm-item">
+            <div class="perm-item-header">
+              <span class="perm-icon">🛡️</span> Ad Consent Message (Google UMP)
+            </div>
+            <p>
+              In regions where consent is required, Google's User Messaging Platform (UMP) presents an ad consent prompt. You can review or update your choice anytime via <strong>Ad choices</strong> in the Application's Settings.
+            </p>
+          </div>
+        </div>
+
+        <p>
+          Moontent does <strong>not</strong> request location, camera, photos, contacts, Motion &amp; Fitness, or Apple Health permission.
+        </p>
+      </section>
+
+      <!-- Section 3 -->
+      <section>
+        <h2>3. How Your Data Is Stored &amp; Shared</h2>
+        <p>
+          Your nights, sound clips, scores, check-ins (how rested, dry mouth, headache, partner woke, notes), remedies, habits, tests, and settings are saved locally on your device.
+        </p>
+        <ul>
+          <li><strong>No Developer Servers:</strong> We operate no server and cannot view, listen to, or access your recordings or logs.</li>
+          <li><strong>Device &amp; iCloud Backups:</strong> Locally stored data may be included in your personal iCloud or computer backup if you have backups enabled.</li>
+          <li><strong>Save Sounds Toggle:</strong> You can turn off <strong>Save sounds</strong> so only numeric metrics and summaries are kept.</li>
+          <li><strong>User-Initiated Sharing:</strong> Clips, night pictures, and 14-night PDF snoring reports are shared only when you explicitly choose to export or share them (for example, with a doctor).</li>
+        </ul>
+      </section>
+
+      <!-- Section 4 -->
+      <section>
+        <h2>4. Third-Party Advertising (Google AdMob)</h2>
+        <p>
+          The free version of Moontent shows Google AdMob ads, including <strong>banner</strong>, <strong>native</strong>, <strong>app open</strong>, and <strong>rewarded</strong> ads. Watching a rewarded ad unlocks one Pro feature one time or for one night and does not remove ads.
+        </p>
+        <p>
+          Google AdMob does not receive your microphone recordings, saved sound clips, or sleep journal entries. To serve, personalize (where permitted), and measure ads, Google AdMob may collect:
+        </p>
+        <ul>
+          <li>Device identifiers (such as IDFA, only if permitted via App Tracking Transparency and consent).</li>
+          <li>IP address and approximate location inferred from the IP address.</li>
+          <li>Ad activity (impressions, clicks, rewarded ad completions) and diagnostic data.</li>
+        </ul>
+        <p>
+          See <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google's Advertising Policy</a> and the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.
+        </p>
+      </section>
+
+      <!-- Section 5 -->
+      <section>
+        <h2>5. Subscriptions &amp; In-App Purchases</h2>
+        <p>
+          Moontent offers an optional <strong>Moontent Pro</strong> auto-renewing subscription (weekly, monthly, or yearly) that removes ads and unlocks all features—including all 5 sleep places, mixing up to 8 sounds together, all-night sound playback, and all funny Snore Studio voices.
+        </p>
+        <ul>
+          <li><strong>Apple Billing:</strong> All purchases, renewals, and <strong>Restore purchase</strong> actions are handled by Apple through the App Store.</li>
+          <li><strong>No Card Storage:</strong> We never see or store your credit card details, billing address, or payment credentials.</li>
+          <li><strong>Manage or Cancel:</strong> Manage subscriptions anytime in Settings &rarr; your name &rarr; Subscriptions.</li>
+        </ul>
+      </section>
+
+      <!-- Section 6 -->
+      <section>
+        <h2>6. Analytics, Accuracy &amp; Recording Notice</h2>
+        <p>
+          Aside from Google AdMob diagnostics described above, we do not run third-party behavioral analytics SDKs. Snoring detection, sound classifications, loudness levels, sleep scores, sleep time, and restless minutes are estimates and may not be accurate.
+        </p>
+        <p>
+          Because the microphone may record other people in the room, you must inform them, obtain consent where required by law, and never use Moontent to record anyone secretly.
+        </p>
+      </section>
+
+      <!-- Section 7 -->
+      <section>
+        <h2>7. Data Retention &amp; Deletion</h2>
+        <p>
+          Data stays on your device (and in your personal backups, if enabled) until you delete it. You can delete a single sound clip, a single night, all sounds, or everything in the Application, or uninstall Moontent to remove local app data.
+        </p>
+      </section>
+
+      <!-- Section 8 -->
+      <section>
+        <h2>8. Children's Privacy</h2>
+        <p>
+          Moontent is <strong>not directed at children under 13</strong>, and we do not knowingly collect personal information from children under 13. If you believe a child has shared data through third-party ad services, contact us so appropriate action can be taken.
+        </p>
+      </section>
+
+      <!-- Section 9 -->
+      <section>
+        <h2>9. Changes to This Privacy Policy</h2>
+        <p>
+          We may update this Privacy Policy when features, SDKs, or App Store requirements change. Updates will be posted at this URL with a revised "Last Updated" date.
+        </p>
+      </section>
+
+      <!-- Section 10 -->
+      <section>
+        <h2>10. Contact Us</h2>
+        <p>
+          For questions about privacy or data handling in Moontent, contact:
+        </p>
+        <div class="contact-card">
+          <strong>Darshan Patel</strong>
+          Surat, Gujarat, India<br>
+          Email: <a href="mailto:pateldarsh8311@gmail.com">pateldarsh8311@gmail.com</a>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer>
+    <div>&copy; 2026 Moontent. All rights reserved.</div>
+    <div>
+      <a href="terms-of-use.html">Terms of Use</a> &bull;
+      <a href="/">Developer Home</a>
+    </div>
+  </footer>
+
+</body>
+</html>
