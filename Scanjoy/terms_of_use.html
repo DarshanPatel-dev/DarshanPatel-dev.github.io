@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terms of Use | Scanjoy: QR Code Generator</title>
+  <meta name="description" content="Terms of Use for Scanjoy: QR Code Generator, including permissions, link safety disclaimer, barcode and sign usage, ads, and non-renewing 7-day ad-free pass." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0d0b1a;
+      --surface: rgba(24, 20, 44, 0.7);
+      --surface-border: rgba(232, 228, 255, 0.08);
+      --surface-hover: rgba(32, 27, 60, 0.85);
+      --primary: #8b5cf6;
+      --primary-glow: rgba(139, 92, 246, 0.35);
+      --accent: #a78bfa;
+      --accent-soft: #ddd6fe;
+      --text-main: #f5f3ff;
+      --text-muted: #a9a3c4;
+      --text-dim: #6f6a8a;
+      --card-radius: 20px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text-main);
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.7;
+      overflow-x: hidden;
+      position: relative;
+      padding-bottom: 5rem;
+    }
+
+    .ambient-glow {
+      position: fixed;
+      width: 500px;
+      height: 500px;
+      border-radius: 50%;
+      filter: blur(140px);
+      z-index: -1;
+      opacity: 0.22;
+      pointer-events: none;
+    }
+    .glow-1 {
+      top: -120px;
+      left: -120px;
+      background: var(--primary);
+    }
+    .glow-2 {
+      bottom: 10%;
+      right: -140px;
+      background: #22d3ee;
+      opacity: 0.12;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      background: rgba(13, 11, 26, 0.82);
+      border-bottom: 1px solid var(--surface-border);
+      z-index: 100;
+      padding: 1.1rem 2rem;
+    }
+    .nav-container {
+      max-width: 900px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo {
+      font-weight: 800;
+      font-size: 1.15rem;
+      letter-spacing: -0.5px;
+      color: var(--text-main);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .logo-badge {
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      background: var(--primary);
+      border-radius: 50%;
+      box-shadow: 0 0 10px var(--primary);
+    }
+    .back-link {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+      transition: color 0.2s;
+    }
+    .back-link:hover {
+      color: var(--text-main);
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 3.5rem auto 0;
+      padding: 0 1.5rem;
+    }
+
+    .doc-header {
+      margin-bottom: 2.5rem;
+      border-bottom: 1px solid var(--surface-border);
+      padding-bottom: 1.8rem;
+    }
+    .app-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 4px 12px 4px 6px;
+      background: rgba(139, 92, 246, 0.1);
+      border: 1px solid rgba(139, 92, 246, 0.3);
+      border-radius: 20px;
+      font-size: 0.82rem;
+      color: var(--accent-soft);
+      margin-bottom: 1rem;
+      font-weight: 600;
+    }
+    .app-tag-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 2px;
+      width: 22px;
+      height: 22px;
+      border-radius: 6px;
+      background: linear-gradient(135deg, #8b5cf6, #22d3ee);
+      font-size: 0.62rem;
+      font-weight: 800;
+      color: var(--text-main);
+      letter-spacing: 0;
+    }
+    h1 {
+      font-size: clamp(2rem, 4vw, 2.8rem);
+      font-weight: 800;
+      line-height: 1.2;
+      letter-spacing: -1px;
+      margin-bottom: 0.8rem;
+    }
+    .effective-date {
+      color: var(--text-dim);
+      font-size: 0.9rem;
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    .summary-box {
+      background: var(--surface);
+      border: 1px solid var(--surface-border);
+      border-left: 4px solid var(--accent);
+      border-radius: 12px;
+      padding: 1.4rem 1.6rem;
+      margin-bottom: 2.5rem;
+      backdrop-filter: blur(10px);
+    }
+    .summary-box p {
+      color: var(--text-main);
+      font-size: 0.96rem;
+      font-weight: 500;
+    }
+
+    .policy-content section {
+      background: var(--surface);
+      border: 1px solid var(--surface-border);
+      border-radius: var(--card-radius);
+      padding: 2rem 2.2rem;
+      margin-bottom: 1.8rem;
+      backdrop-filter: blur(16px);
+    }
+    .policy-content h2 {
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .policy-content p {
+      color: var(--text-muted);
+      font-size: 0.98rem;
+      margin-bottom: 1.1rem;
+    }
+    .policy-content p:last-child {
+      margin-bottom: 0;
+    }
+    .policy-content a {
+      color: var(--accent);
+    }
+
+    ul {
+      list-style-type: disc;
+      padding-left: 1.4rem;
+      color: var(--text-muted);
+      margin-bottom: 1.2rem;
+    }
+    li {
+      margin-bottom: 0.5rem;
+      font-size: 0.96rem;
+    }
+    li strong {
+      color: var(--text-main);
+    }
+
+    .contact-card {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--surface-border);
+      border-radius: 14px;
+      padding: 1.4rem;
+      margin-top: 1rem;
+      color: var(--text-muted);
+    }
+    .contact-card strong {
+      color: var(--text-main);
+      display: block;
+      margin-bottom: 0.3rem;
+    }
+    .contact-card a {
+      color: var(--accent);
+      text-decoration: none;
+      word-break: break-all;
+    }
+
+    footer {
+      max-width: 900px;
+      margin: 4rem auto 0;
+      padding: 2rem 1.5rem 0;
+      border-top: 1px solid var(--surface-border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      color: var(--text-dim);
+      font-size: 0.88rem;
+    }
+    footer a {
+      color: var(--text-muted);
+      text-decoration: none;
+    }
+    footer a:hover {
+      color: var(--text-main);
+    }
+
+    @media (max-width: 600px) {
+      .policy-content section {
+        padding: 1.5rem;
+      }
+      header {
+        padding: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="ambient-glow glow-1"></div>
+  <div class="ambient-glow glow-2"></div>
+
+  <header>
+    <div class="nav-container">
+      <a href="/" class="logo">
+        <span class="logo-badge"></span>
+        Darshan Patel
+      </a>
+      <a href="/" class="back-link">&larr; Back to Home</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="doc-header">
+      <div class="app-tag"><span class="app-tag-icon">SJ</span> Scanjoy: QR Code Generator</div>
+      <h1>Terms of Use</h1>
+      <div class="effective-date">Last Updated: January 2027</div>
+    </div>
+
+    <div class="summary-box">
+      <p>
+        <strong>Notice:</strong> By downloading, installing, or using <em>Scanjoy: QR Code Generator</em>, you agree to these Terms of Use and the Apple Standard EULA. Always verify scanned links, barcodes, Wi-Fi credentials, and expiry dates independently before acting on them.
+      </p>
+    </div>
+
+    <div class="policy-content">
+
+      <section>
+        <h2>1. Scope of License</h2>
+        <p>
+          We grant you a personal, revocable, non-exclusive, non-transferable, limited license to install and use <strong>Scanjoy: QR Code Generator</strong> ("the Application") on iPhone and iPad devices you own or control, subject to Apple Media Services terms and these Terms.
+        </p>
+        <p>
+          You agree not to reverse engineer, decompile, disassemble, or extract source code or proprietary assets from the Application.
+        </p>
+      </section>
+
+      <section>
+        <h2>2. Permissions &amp; Acceptable Use</h2>
+        <ul>
+          <li><strong>Camera &amp; Photos:</strong> Granting camera or photo access enables live scanning, photo scanning, and saving generated codes or signs. You are responsible for ensuring you have rights to scan, reproduce, or print any third-party logos, menus, or materials.</li>
+          <li><strong>Notifications:</strong> Expiry date reminders depend on notification permissions, device power, and OS scheduling; do not rely on them for safety-critical or regulated compliance tracking.</li>
+          <li><strong>Lawful Content:</strong> Do not use Scanjoy to generate or distribute QR codes, barcodes, or signs that link to malware, phishing, fraud, or unlawful content.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>3. Link Safety, Barcodes &amp; User Responsibility</h2>
+        <p>
+          Although Scanjoy includes risky link warnings before opening URLs and supports product lookups or web searches for barcodes, automated checks cannot guarantee every link, Wi-Fi network, contact card, or product record is safe or accurate.
+        </p>
+        <ul>
+          <li>Review destination domains and contents before opening links or exporting batch tables.</li>
+          <li>Test printed QR codes, barcodes, and shop/menu/Wi-Fi signs before public deployment.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>4. 7-Day Ad-Free Pass &amp; In-App Purchases</h2>
+        <p>
+          Scanjoy offers a weekly ad-removal plan as a <strong>one-time payment for 7 days that does not renew automatically</strong>.
+        </p>
+        <ul>
+          <li><strong>No Auto-Renewal:</strong> You will not be billed automatically at the end of the 7-day period; purchasing ad removal again requires a new manual purchase.</li>
+          <li><strong>Payment &amp; Refunds:</strong> Billing is processed by Apple through the App Store. Refunds and purchase disputes are governed by Apple Media Services policies.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>5. Advertisements &amp; Third-Party Services</h2>
+        <p>
+          When no active 7-day ad-free pass is in effect, the Application may display Google AdMob advertisements. Third-party websites, search results, and advertised products are outside our control. See our <a href="privacy-policy.html">Privacy Policy</a> for data details.
+        </p>
+      </section>
+
+      <section>
+        <h2>6. Disclaimer of Warranties ("AS IS")</h2>
+        <p>
+          The Application is provided on an <strong>"AS IS"</strong> and <strong>"AS AVAILABLE"</strong> basis without warranties of any kind, express or implied, including uninterrupted availability, scan accuracy, threat detection completeness, or compatibility with every printer or barcode reader.
+        </p>
+      </section>
+
+      <section>
+        <h2>7. Limitation of Liability</h2>
+        <p>
+          To the maximum extent permitted by applicable law, we are not liable for damages arising from malicious or inaccurate scanned links, misread barcodes or printed signs, missed expiry reminders, loss of local history or lists, or indirect, incidental, or consequential damages.
+        </p>
+      </section>
+
+      <section>
+        <h2>8. Governing Terms &amp; Apple EULA</h2>
+        <p>
+          These Terms supplement the <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple Standard EULA</a>. Where these Terms conflict with the Apple Standard EULA regarding app-specific rules, these Terms control to the extent permitted.
+        </p>
+      </section>
+
+      <section>
+        <h2>9. Changes to These Terms</h2>
+        <p>
+          We may update these Terms from time to time and post revisions at this URL with an updated "Last Updated" date. Continued use constitutes acceptance.
+        </p>
+      </section>
+
+      <section>
+        <h2>10. Contact &amp; Legal Inquiries</h2>
+        <p>
+          For questions, support, or inquiries regarding these Terms of Use, please contact:
+        </p>
+        <div class="contact-card">
+          <strong>Darshan Patel</strong>
+          Surat, Gujarat, India<br>
+          Email: <a href="mailto:pateldarsh8311@gmail.com">pateldarsh8311@gmail.com</a>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer>
+    <div>&copy; 2027 Scanjoy: QR Code Generator. All rights reserved.</div>
+    <div>
+      <a href="privacy-policy.html">Privacy Policy</a> &bull;
+      <a href="/">Developer Home</a>
+    </div>
+  </footer>
+
+</body>
+</html>
